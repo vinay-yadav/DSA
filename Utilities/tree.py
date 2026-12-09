@@ -189,10 +189,10 @@ def postOrderTraversal(rootNode: Optional[TreeNode]) -> List:
 
 def preOrderTraversalIterative(rootNode: Optional[TreeNode]) -> List:
     if rootNode is None:
-        return list()
+        return []
 
-    stack: List[TreeNode] = list()
-    preOrderElements: List[int] = list()
+    stack: List[TreeNode] = []
+    preOrderElements: List[int] = []
     curr: Optional[TreeNode] = rootNode
 
     while curr is not None or stack:

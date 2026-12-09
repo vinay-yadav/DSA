@@ -3,7 +3,7 @@
 """
 
 import heapq
-from collections import deque, defaultdict, Counter
+from collections import Counter, defaultdict, deque
 
 
 class Solution:
