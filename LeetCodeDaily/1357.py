@@ -28,7 +28,6 @@ class Cashier:
 
 
 if __name__ == "__main__":
-
     # design problem
     def run(ops, args):
         obj, out = None, []

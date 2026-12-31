@@ -14,7 +14,7 @@ class Solution:
 
         if idx == -1:
             return 0
-        
+
         n = len(nums)
 
         preifxSum = [0] * n
@@ -22,7 +22,7 @@ class Solution:
         for i in range(1, n):
             num = 1 if nums[i] == target else 0
             preifxSum[i] = preifxSum[i - 1] + num
-        
+
         ans = 0
         for i in range(n):
             for j in range(i, n):

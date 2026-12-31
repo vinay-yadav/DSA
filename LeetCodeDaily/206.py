@@ -11,7 +11,7 @@ class Solution:
     def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:
         if not head:
             return None
-        
+
         prev, curr, future = None, head, head.next
 
         while curr:
@@ -21,14 +21,14 @@ class Solution:
 
             if future:
                 future = future.next
-        
+
         return prev
 
 
 if __name__ == "__main__":
     testCases = [
-        ([1,2,3,4,5], [5,4,3,2,1]),
-        ([1,2], [2,1]),
+        ([1, 2, 3, 4, 5], [5, 4, 3, 2, 1]),
+        ([1, 2], [2, 1]),
         ([], []),
     ]
 

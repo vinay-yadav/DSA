@@ -4,6 +4,7 @@ Minimum Cost to Divide Array Into Subarrays
 
 # New Prefix Sum Approach
 
+
 class Solution:
     def minimumCost(self, nums: list[int], cost: list[int], k: int) -> int:
         n = len(nums)

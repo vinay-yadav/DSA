@@ -16,7 +16,7 @@ class Solution:
     def func(self, i):
         if self.dp[i] != -1:
             return self.dp[i]
-        
+
         self.calls += 1
         self.dp[i] = self.func(i - 1) + self.func(i - 2)
         return self.dp[i]

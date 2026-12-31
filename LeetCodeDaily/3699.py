@@ -35,7 +35,6 @@ class Solution:
         return total % MOD
 
 
-
 if __name__ == "__main__":
     testCases = [
         (3, 4, 5, 2),

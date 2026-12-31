@@ -73,7 +73,7 @@ class Solution:
         TC: O(m * n)
         SC: O(m * n)
         """
-    
+
         if k == 0:
             return grid
 

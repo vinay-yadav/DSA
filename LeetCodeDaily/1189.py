@@ -19,8 +19,9 @@ class Solution:
 
         singleCharFreq = min(freqDict["b"], freqDict["a"], freqDict["n"])
         doubleCharFreq = min(freqDict["l"], freqDict["o"])
-        
+
         return min(singleCharFreq, doubleCharFreq // 2)
+
 
 if __name__ == "__main__":
     testCases = [
@@ -31,7 +32,7 @@ if __name__ == "__main__":
             "krhizmmgmcrecekgyljqkldocicziihtgpqwbticmvuyznragqoyrukzopfmjhjjxemsxmrsxuqmnkrzhgvtgdgtykhcglurvppvcwhrhrjoislonvvglhdciilduvuiebmffaagxerjeewmtcwmhmtwlxtvlbocczlrppmpjbpnifqtlninyzjtmazxdbzwxthpvrfulvrspycqcghuopjirzoeuqhetnbrcdakilzmklxwudxxhwilasbjjhhfgghogqoofsufysmcqeilaivtmfziumjloewbkjvaahsaaggteppqyuoylgpbdwqubaalfwcqrjeycjbbpifjbpigjdnnswocusuprydgrtxuaojeriigwumlovafxnpibjopjfqzrwemoinmptxddgcszmfprdrichjeqcvikynzigleaajcysusqasqadjemgnyvmzmbcfrttrzonwafrnedglhpudovigwvpimttiketopkvqw",
             10,
         ),
-        ("lloo", 0)
+        ("lloo", 0),
     ]
 
     for idx, (*inputs, expected) in enumerate(testCases):

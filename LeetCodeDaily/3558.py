@@ -16,7 +16,7 @@ class Solution:
                 nodeAdjMap[u].append(v)
             else:
                 nodeAdjMap[u] = [v]
-            
+
             if nodeAdjMap.get(v, None) is not None:
                 nodeAdjMap[v].append(u)
             else:

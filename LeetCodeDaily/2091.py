@@ -24,11 +24,13 @@ class Solution:
 
         left, right = min(minIndex, maxIndex), max(minIndex, maxIndex)
 
+        # fmt: off
         return min(
             right + 1,                  # delete from left
             n - left,                   # delete from right
             (left + 1) + (n - right)    # delete one from left and one from right
         )
+        # fmt: on
 
 
 if __name__ == "__main__":

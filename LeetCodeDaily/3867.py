@@ -17,14 +17,14 @@ class Solution:
         prefixGcd = [0] * n
         prefixGcd[0] = nums[0]
 
-        for i in range(1, n):               # O(n)
+        for i in range(1, n):  # O(n)
             curr = max(nums[i], curr)
             prefixGcd[i] = math.gcd(curr, nums[i])
 
-        prefixGcd.sort()                    # O(nlogn)
+        prefixGcd.sort()  # O(nlogn)
 
         i, j = 0, n - 1
-        while i < j:                        # O(n)
+        while i < j:  # O(n)
             result += math.gcd(prefixGcd[i], prefixGcd[j])
             i += 1
             j -= 1
@@ -44,14 +44,14 @@ class Solution:
         prefixGcd = [0] * n
         prefixGcd[0] = math.gcd(nums[0], mx[0])
 
-        for i in range(1, n):               # O(n)
+        for i in range(1, n):  # O(n)
             mx[i] = max(nums[i], mx[i - 1])
             prefixGcd[i] = math.gcd(mx[i], nums[i])
 
-        prefixGcd.sort()                    # O(nlogn)
+        prefixGcd.sort()  # O(nlogn)
 
         i, j = 0, n - 1
-        while i < j:                        # O(n)
+        while i < j:  # O(n)
             result += math.gcd(prefixGcd[i], prefixGcd[j])
             i += 1
             j -= 1
