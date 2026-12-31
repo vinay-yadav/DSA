@@ -2,8 +2,24 @@
 Find Center of Star Graph
 """
 
+from collections import defaultdict
+
 
 class Solution:
+    def findCenter2(self, edges: list[list[int]]) -> int:
+        n = len(edges)
+
+        adj = defaultdict(list)
+        for u, v in edges:
+            adj[u].append(v)
+            adj[v].append(u)
+
+        for k, v in adj.items():
+            if len(v) == n:
+                return k
+
+        return -1
+
     def findCenter1(self, edges: list[list[int]]) -> int:
         n = len(edges) + 1
         degree_count = [0] * (n + 1)
